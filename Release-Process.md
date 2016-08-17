@@ -1,7 +1,7 @@
 All releases are to be off of the master branch.
 
 1. When you are ready to stage a release you should:
-  1. Double check that everything for the release has been merged into master
+  1. Double check that everything for the release has been merged into master. Delete any feature branches that are merged.
   1. Run `bumpversion` to increment the version number. This will create a new git tag for the release. The tag should look like `v0.3.15` and match the version number of the release.
   1. Push the new tag to Github.
 1. Travis will build the application and push it to the Releases page on Github.
