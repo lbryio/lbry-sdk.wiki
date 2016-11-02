@@ -1,0 +1,19 @@
+# Dev Process
+
+1. code code code commit code test code commit test feedback code test ...
+   1. n.b - a WIP pull request can be created here to solicit feedback
+1. squash/rebase code for sharing, write quality commit messages
+1. run automated linting/testing suite. if there are issues, goto 1
+1. test the code yourself (on every OS/platform/environment we support)
+1. create PR (or update existing PR)
+1. assign someone to review and approve your PR. if reviewer raises any issues, goto 1
+1. squash fixup commits; merge your PR into master; delete branch
+1. close ticket in Asana, see magical unicorn, pat yourself on the back (if flexible enough)
+
+# Code Standards
+
+1. Every commit in master should work and pass tests/linting 
+2. Rebasing is preferred to merge commits for incorporating changes from master
+3. Commit messages should be informative, useable for release notes, and provide context/explanation for the change being made
+4. Commits on master should stand-alone
+5. Force pushes on feature branches are allowed; please commit early and often, but clean-up the mess before merging into master.
