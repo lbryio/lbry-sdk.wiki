@@ -17,3 +17,8 @@
 3. Commit messages should be informative, usable for release notes, and provide context/explanation for the change being made
 4. Commits on master should stand-alone
 5. Force pushes on feature branches are allowed; please commit early and often, but clean-up the mess before merging into master.
+
+
+# Code Review
+
+1. *Reviewing code takes priority over writing code*. Code waiting for review means that somebody else is blocking. Be a good teammate. Also, code that is written but not merged is wasted inventory and expensive.
