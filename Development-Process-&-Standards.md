@@ -14,6 +14,6 @@
 
 1. Every commit in master should work and pass tests/linting 
 2. Rebasing is preferred to merge commits for incorporating changes from master
-3. Commit messages should be informative, useable for release notes, and provide context/explanation for the change being made
+3. Commit messages should be informative, usable for release notes, and provide context/explanation for the change being made
 4. Commits on master should stand-alone
 5. Force pushes on feature branches are allowed; please commit early and often, but clean-up the mess before merging into master.
