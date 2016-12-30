@@ -10,7 +10,7 @@ will be the most likely to work.
 
 ### Windows
 
- * ??
+ * Windows 10
 
 ### Linux
 
