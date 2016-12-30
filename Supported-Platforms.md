@@ -14,4 +14,5 @@ will be the most likely to work.
 
 ### Linux
 
+ * Ubuntu 14.04
  * Ubuntu 16.04
