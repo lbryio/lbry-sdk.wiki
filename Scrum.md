@@ -1,0 +1,19 @@
+## Definition of Ready
+
+- has a title
+- has a story?
+- has a time/complexity estimate
+- team agrees they understand what is to be done
+- team agrees item is ready
+
+
+## Definition of Done
+
+- required work is done
+- unit/functional/integration/regression tests pass
+- finished work was tested manually
+- its secure
+- documentation is written/updated
+- code is merged into master
+- code is ready to go live
+- team agrees item is done
