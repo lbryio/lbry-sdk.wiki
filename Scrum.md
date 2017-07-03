@@ -10,6 +10,7 @@
 ## Definition of Done
 
 - required work is done
+- tests for new work are written and pass
 - unit/functional/integration/regression tests pass
 - finished work was tested manually
 - its secure
