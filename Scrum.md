@@ -1,4 +1,4 @@
-## Definition of Ready
+## Definition of "Ready for Work"
 
 - has a title
 - has a story?
@@ -7,7 +7,7 @@
 - team agrees item is ready
 
 
-## Definition of Done
+## Definition of "Done"
 
 - required work is done
 - tests for new work are written and pass
