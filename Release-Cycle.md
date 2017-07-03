@@ -1,58 +1,22 @@
 # Release Cycle
 
-LBRY follows the below two week release cycle.  The ten working days include 
+We're on a one-week Scrum-lite system.
 
- - 6.5 developments days
- - 2.5 QA days
- - 1 planning/release days
+## Monday 
 
-### Day  1 (Wed, starting at 12pm) #planning
- - 4:30pm Meeting
- - Debrief of previous release cycle
- - Plan next cycle, outline deliverables
- - Update Roadmap
+- 10am - Company-wide meeting
+- 10:15am - Sprint planning
 
-### Day  2 (Thu)
- - Make stuff
+## Wednesday
 
-### Day  3 (Fri)
- - make stuff
- - 2:50pm standup before company meeting
+- 10am - standup
 
-### Day  6 (Mon) #standup 
- - make stuff
- - 4:50pm standup
+## Friday
 
-### Day  7 (Tue) 
- - make stuff
+- 10am - standup
 
-### Day  8 (Wed) #standup 
- - make stuff
- - 4:50pm standup
+# Sprint Board
 
-### Day  9 (Thu)
- - make stuff
+The sprint board is [here](https://github.com/lbryio/lbry#boards). Install the [Zenhub extension](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) if you can't see it.
 
-### Day 10 (Fri) #prerelease #standup 
- - 9am feature freeze
- - 12pm pre-release is up
-    - version x.y.z-rc1
-    - release notes up on github
-    - announce to slack for QA
- - 2:50pm standup before company meeting
- - gather feedback, fix bugs
-
-### Day 13 (Mon) #standup 
- - fix bugs
- - continue to post release candidates with fixes
- - 2:50pm standup
-
-### Day 14 (Tue)
- - fix bugs
- - continue to post release candidates with fixes
-
-### Day 15 (Weds) #release
- - 10am commit freeze
-    - all developers need to sign-off that a release is ready.
- - 12pm release is up
-    - version x.y.z
+_All times are US/Eastern._
