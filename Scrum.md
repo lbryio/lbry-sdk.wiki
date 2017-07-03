@@ -1,7 +1,7 @@
 ## Definition of "Ready for Work"
 
 - has a title
-- has a story?
+- has a story (a sentence of the form `As a <user type>, I want <a goal> so that <benefit>`
 - has a time/complexity estimate
 - team agrees they understand what is to be done
 - team agrees item is ready
