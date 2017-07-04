@@ -19,3 +19,4 @@
 - code is ready to go live
 - team agrees item is done
 - work is at least in an RC
+- if PR was merged, PR branch is deleted
