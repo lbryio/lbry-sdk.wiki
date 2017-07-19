@@ -4,7 +4,7 @@ Git history is similar to code in that it is written once but it is read dozens 
 
 ```
 git fetch
-git checkout -b new_branch origin/master
+git checkout -b your_branch_name origin/master
 ```
 
 ## Rebase onto master daily
