@@ -40,3 +40,9 @@ git checkout master
 git pull
 git merge --no-ff your_branch_name
 ```
+
+## Example
+
+Here's an example of a commit graph that's easy to follow and understand:
+
+![http://i.imgur.com/WyKgtTG.png]()
