@@ -1,4 +1,3 @@
-## Changelog format
 #### Sometimes there will be fixes that don't have an issue, in such cases please be as descriptive as possible.
 
 
