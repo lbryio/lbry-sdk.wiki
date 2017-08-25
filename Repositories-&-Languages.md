@@ -7,10 +7,15 @@ This page exists to map out a list of our GitHub repositories, and categorize th
 
 ## Go
 
-## C++
-
-- https://github.com/lbryio/lbrycrd
 
 ## Electron
 
 - https://github.com/lbryio/lbry-app
+
+## Node.js
+
+- https://github.com/lbryio/lbry-wunderbot
+
+## C++
+
+- https://github.com/lbryio/lbrycrd
