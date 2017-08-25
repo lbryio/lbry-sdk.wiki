@@ -14,13 +14,10 @@ This page exists to map out a list of our GitHub repositories, and categorize th
 - https://github.com/lbryio/reflector.go
 - https://github.com/lbryio/ozzo-validation
 
-## Electron
+## Javascript
 
-- https://github.com/lbryio/lbry-app
-
-## Node.js
-
-- https://github.com/lbryio/lbry-wunderbot
+- https://github.com/lbryio/lbry-app (React, Node, Electron)
+- https://github.com/lbryio/lbry-wunderbot (Node)
 
 ## C++
 
