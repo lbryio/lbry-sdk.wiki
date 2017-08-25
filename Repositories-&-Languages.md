@@ -11,6 +11,7 @@ This page exists to map out a list of our GitHub repositories, and categorize th
 
 ## Go
 - https://github.com/lbryio/reflector.go
+- https://github.com/lbryio/ozzo-validation
 
 ## Electron
 
