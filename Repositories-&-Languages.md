@@ -5,3 +5,4 @@ This page exists to map out a list of our GitHub repositories, and categorize th
 ## Go
 
 ## C++
+https://github.com/lbryio/lbrycrd
