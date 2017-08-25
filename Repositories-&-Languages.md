@@ -14,7 +14,7 @@ This page exists to map out a list of our GitHub repositories, and categorize th
 - https://github.com/lbryio/reflector.go
 - https://github.com/lbryio/ozzo-validation
 
-## Javascript
+## JavaScript
 
 - https://github.com/lbryio/lbry-app (React, Node, Electron)
 - https://github.com/lbryio/lbry-wunderbot (Node)
