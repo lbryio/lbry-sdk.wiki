@@ -4,6 +4,9 @@ This page exists to map out a list of our GitHub repositories, and categorize th
 
 - https://github.com/lbryio/lbry
 - https://github.com/lbryio/lbryum
+- https://github.com/lbryio/lbryum-server
+- https://github.com/lbryio/lbryschema
+- https://github.com/lbryio/lighthouse-deprecated (Deprecated)
 
 ## Go
 
