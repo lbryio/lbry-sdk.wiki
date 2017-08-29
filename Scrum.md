@@ -22,5 +22,4 @@ Sprints start at 12pm Monday and end at 6pm Friday (US/Eastern).
 - code is merged into master
 - code is ready to go live
 - team agrees item is done
-- work is at least in an RC
-- if PR was merged, PR branch is deleted
+- if there was a PR that was merged, PR branch is deleted
