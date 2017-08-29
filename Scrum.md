@@ -1,6 +1,6 @@
 ## Important Times
 
-Sprints start at 12pm Monday and end at 6pm Friday (US/Eastern). 
+Sprints start at 12pm Tuesday and end at 6pm Monday (US/Eastern). 
 
 ## Definition of "Ready for Work"
 
