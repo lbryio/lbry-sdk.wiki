@@ -22,4 +22,4 @@
 
 # Code Review
 
-1. *Reviewing code takes priority over writing code*. Code waiting for review means that somebody else is blocking. Be a good teammate. Also, code that is written but not merged is wasted inventory and expensive.
+1. *Reviewing code takes priority over writing code*. Code waiting for review means that somebody else is blocked. Be a good teammate. Also, code that is written but not merged is wasted inventory and expensive.
