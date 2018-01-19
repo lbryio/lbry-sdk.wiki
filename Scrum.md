@@ -1,12 +1,34 @@
-## Important Times
+## Overview
 
-Sprints start at 12pm Tuesday and end at 6pm Monday (US/Eastern). 
+We're on a two-week sprint cycle. Sprints start on Tuesday.
+
+_All times are US/Eastern_
+
+## Sprint Board
+
+The sprint board is [here](https://github.com/lbryio/lbry#boards). Install the [Zenhub extension](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) if you can't see it.
+
+## Cycle
+
+- Tuesday: load and start next sprint
+- Wednesday: standup
+- Thursday: _no interruptions_
+- Friday: standup
+- Monday: all-hands
+- Tuesday: grooming
+- Wednesday: standup
+- Thursday: _no interruptions_
+- Friday: standup
+- Monday: all-hands, demo day
+
+Protocol team standups are at 10am, app team standups are at 11am.
 
 ## Definition of "Ready for Work"
 
 - has a title
-- has a story (a sentence of the form `As a <user type>, I want <a goal> so that <benefit>`
+- has a [user story](https://en.wikipedia.org/wiki/User_story#Common_templates)
 - has a time/complexity estimate
+- takes no longer than one day
 - team agrees they understand what is to be done
 - team agrees item is ready
 
