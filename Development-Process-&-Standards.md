@@ -23,7 +23,6 @@ Protocol team standups are at 10am, app team standups are at 11am.
 - has a title
 - has a [user story](https://en.wikipedia.org/wiki/User_story#Common_templates)
 - has a time/complexity estimate
-- takes no longer than one day
 - team agrees they understand what is to be done
 - team agrees item is ready
 
