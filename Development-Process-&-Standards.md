@@ -55,7 +55,7 @@ Protocol team standups are at 10am, app team standups are at 11am.
 
 ## Code Standards
 
-0. (the maxims)[https://gist.github.com/lyoshenka/0a43205aa9a072b196ff87e2c689a8b9]
+0. [the maxims](https://gist.github.com/lyoshenka/0a43205aa9a072b196ff87e2c689a8b9)
 1. Every commit in master should work and pass tests/linting 
 2. See [Branching and Merging](https://github.com/lbryio/lbry/wiki/Branching-and-Merging) for how to git
 3. Commit messages should be informative, usable for release notes, and provide context/explanation for the change being made
