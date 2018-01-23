@@ -12,11 +12,11 @@ Protocol team standups are at 10am, app team standups are at 11am.
 
 ## Story Points
 
-- 1: half a day
-- 2: a day
-- 5: several days
-- 10: a week
-- 20: two or more weeks
+- `1` - half a day
+- `2` - a day
+- `5` - several days
+- `10` - a week
+- `20` - two or more weeks
 
 ## Definition of "Ready for Work"
 
