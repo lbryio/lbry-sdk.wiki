@@ -1,6 +1,6 @@
 ## Overview
 
-We're on a two-week sprint cycle. Sprints start on Tuesday.
+We're doing Scrum-lite. Sprints start on Monday.
 
 _All times are US/Eastern_
 
@@ -8,20 +8,15 @@ _All times are US/Eastern_
 
 The sprint board is [here](https://github.com/lbryio/lbry#boards). Install the [Zenhub extension](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) if you can't see it.
 
-## Cycle
-
-- Tuesday: load and start next sprint
-- Wednesday: standup
-- Thursday: _no interruptions_
-- Friday: standup
-- Monday: all-hands
-- Tuesday: grooming
-- Wednesday: standup
-- Thursday: _no interruptions_
-- Friday: standup
-- Monday: all-hands, demo day
-
 Protocol team standups are at 10am, app team standups are at 11am.
+
+## Story Points
+
+- 1: half a day
+- 2: a day
+- 5: several days
+- 10: a week
+- 20: two or more weeks
 
 ## Definition of "Ready for Work"
 
