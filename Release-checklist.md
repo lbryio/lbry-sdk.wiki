@@ -1,0 +1,8 @@
+- Run release tool
+- Let Brinck know release is up
+- Ensure [API and CLI docs](lbry.io/api) are correct
+- Update our servers
+	- dht seeds
+	- lbryum servers
+	- speech
+- Delete RCs
