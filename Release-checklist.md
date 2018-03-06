@@ -1,7 +1,7 @@
 - Let Brinck know release is about to go up
 - Run release tool
 - QA release with app and speech (does homepage load? do a few new videos download and play?)
-- Ensure [API and CLI docs](https://lbry.io/api) are correct
+- Ensure [API and CLI docs](https://lbry.io/api) are [correct](https://github.com/lbryio/lbry/wiki/Daemon-docstring-formatting)
 - Update our servers
 	- dht seeds
 	- lbryum servers
