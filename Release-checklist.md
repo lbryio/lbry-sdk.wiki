@@ -1,6 +1,7 @@
+- Let Brinck know release is about to go up
 - Run release tool
-- Let Brinck know release is up
-- Ensure [API and CLI docs](lbry.io/api) are correct
+- QA release with app and speech (does homepage load? do a few new videos download and play?)
+- Ensure [API and CLI docs](https://lbry.io/api) are correct
 - Update our servers
 	- dht seeds
 	- lbryum servers
