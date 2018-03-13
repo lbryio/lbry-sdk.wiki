@@ -1,6 +1,6 @@
 All the docstrings for the jsonrpc commands must adhere to this format so they can be parsed by the scripts which generate the documentation. The script is [here](https://github.com/lbryio/lbry/blob/master/scripts/gen_docs.py) if you want to make changes.
 
-There are [examples](#example-1) at the bottom if you learn best that way, or if you like copy-pasting.
+There are [examples](#example-1) below for those who learn best that way, or who like copy-pasting.
 
 *Please note that the colons(:) are important.*
 
