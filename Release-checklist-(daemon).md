@@ -1,4 +1,5 @@
 - Let Brinck know release is about to go up
+- Make sure there are no RCs in requirements.txt (e.g. lbryum, lbryschema)
 - Run release tool
 - QA release with app and speech (does homepage load? do a few new videos download and play?)
 - Ensure [API and CLI docs](https://lbry.io/api) are [correct](https://github.com/lbryio/lbry/wiki/Daemon-docstring-formatting)
