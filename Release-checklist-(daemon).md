@@ -6,7 +6,7 @@
 - Ensure [CHANGELOG](https://github.com/lbryio/lbry/blob/master/CHANGELOG.md) is [correct]
 (https://github.com/lbryio/lbry/wiki/Changelog-Format).
 - Delete RCs on github
-- Announce in #tech that new daemon has been released
+- Announce in Slack #tech that new daemon has been released
 - Update our servers
 	- dht seeds
 	- lbryum servers
