@@ -7,6 +7,8 @@
 - Delete RCs on github
 - Announce in Slack #tech that new daemon has been released, and tag Brinck too
 - Update our servers
-	- dht seeds
 	- lbryum servers
+	- dht seeds
+	- cluster hosts
+	- daemon.lbry.tech
 	- speech
