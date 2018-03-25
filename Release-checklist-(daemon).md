@@ -5,6 +5,7 @@
 - Ensure [API and CLI docs](https://lbry.io/api) are [correct](https://github.com/lbryio/lbry/wiki/Daemon-docstring-formatting)
 - Ensure [CHANGELOG](https://github.com/lbryio/lbry/blob/master/CHANGELOG.md) is [correct](https://github.com/lbryio/lbry/wiki/Changelog-Format)
 - Delete RCs on github
+- Deleted merged branches
 - Announce in Slack #tech that new daemon has been released, and tag Brinck too
 - Update our servers
 	- lbryum servers
