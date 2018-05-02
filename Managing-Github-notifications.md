@@ -2,7 +2,7 @@ When you get added to the lbryio github org, you'll automatically be subscribed 
 
 ## Option 1: Before you get added
 
-If you happen to find this page before you get added to the org, you can temporarily disable automatic watching of repos. Go to [your notification settings](https://github.com/settings/notifications) and uncheck the "Automatically watch repositories" checkbox. You can re-check this box after you've been added to the org.
+If you happen to find this page before you get added to the lbryio org, you can temporarily disable automatic watching of repos. Go to [your notification settings](https://github.com/settings/notifications) and uncheck the "Automatically watch repositories" checkbox. You can re-check this box after you've been added to the org.
 
 ## Options 2: After you've been added
 
