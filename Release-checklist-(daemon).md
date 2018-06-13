@@ -13,3 +13,4 @@
 	- cluster hosts
 	- daemon.lbry.tech
 	- speech
+        - web-daemon
