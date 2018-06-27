@@ -7,10 +7,10 @@
 - Delete RCs on github
 - Deleted merged branches
 - Announce in Slack #tech that new daemon has been released, and tag Brinck too
-- Update our servers
+- Update our servers (If daemon team does not update, ping person responsible for below areas)
 	- lbryum servers
 	- dht seeds
 	- cluster hosts
 	- daemon.lbry.tech
 	- speech
-        - web-daemon
+
