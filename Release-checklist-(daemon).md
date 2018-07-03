@@ -12,5 +12,5 @@
 	- dht seeds
 	- cluster hosts
 	- daemon.lbry.tech
-	- speech
+	- speech (staging/prod)
 
