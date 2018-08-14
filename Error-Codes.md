@@ -46,6 +46,7 @@ Code | Name
 229 | Disconnected from lbryumx server due to unresponsiveness.
 **23x** | P2P connection errors.
 **24x** | P2P download errors.
+240 | Failed to download blob. *generic*
 **25x** | P2P upload errors.
 **26x** | DHT connectivity issues.
 **27x** | DHT protocol issues.
