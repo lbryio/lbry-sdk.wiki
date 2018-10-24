@@ -48,6 +48,7 @@ git merge --no-ff your_branch_name
 git push
 git push --delete origin your_branch_name
 ```
+**Note:** There's no way to do this exact flow when merging PRs on Github. If you use the "create merge commit" option, it will not rebase. If you use "rebase and merge", it will not create a merge commit. In light of this, if you're gonna merge on Github, its ok not to rebase beforehand. Please still try to rebase when you can, for example before you create the PR. It this makes the history a lot easier to read.
 
 ## Example
 
